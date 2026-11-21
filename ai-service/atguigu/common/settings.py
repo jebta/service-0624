@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     internal_service_token: str = Field(..., description="微服务内部调用共享令牌")
     jwt_secret: str = Field(..., description="JWT 签名密钥")
     jwt_algorithm: str = Field("HS256", description="JWT 签名算法")
-    ecommerce_base_url: str = Field("http://127.0.0.1:8001/api/v1", description="电商业务服务接口地址")
+    ecommerce_base_url: str = Field("http://192.168.200.166:8001/api/v1", description="电商业务服务接口地址")
     ecommerce_timeout_seconds: float = Field(8.0, description="调用电商业务服务的 HTTP 超时秒数")
 
     llm_provider: Literal["deepseek", "qwen"] = Field(

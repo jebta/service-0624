@@ -43,3 +43,21 @@ class EcommerceClient:
             # 3.2 返回接口数据（字典对象）
             return response.json()
 
+
+def get_ecommerce_client(access_token: str, user_id: str | None = None):
+    """按配置返回线上客户端或 fixture 客户端。
+
+    `ECOMMERCE_MODE=fixture` 时走本地合成世界，用于离线评测；生产默认 live。
+    fixture 客户端仅在评测时惰性导入，避免生产环境依赖 finetune 子项目。
+    """
+    settings = get_settings()
+    if settings.ecommerce_mode == "fixture":
+        from finetune.data.fixture_client import FixtureEcommerceClient
+
+        if not user_id:
+            raise ValueError("fixture 模式必须提供 user_id")
+        return FixtureEcommerceClient(user_id=user_id)
+
+    return EcommerceClient(access_token=access_token)
+
+

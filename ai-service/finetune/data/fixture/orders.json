@@ -1,0 +1,2308 @@
+[
+  {
+    "id": "ORDER_001",
+    "user_id": "USER_015",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 199.0,
+    "created_at": "2026-10-25T21:54:00+08:00",
+    "address": "广州市天河区体育西路400号15号楼15单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_021",
+        "product_name": "儿童绘本套装",
+        "quantity": 1,
+        "unit_price": 199.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_002",
+    "user_id": "USER_002",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 78.0,
+    "created_at": "2026-11-20T16:13:00+08:00",
+    "address": "上海市浦东新区张江路100号2号楼2单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_006",
+        "product_name": "陶瓷马克杯",
+        "quantity": 2,
+        "unit_price": 39.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_003",
+    "user_id": "USER_018",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 477.0,
+    "created_at": "2026-10-20T15:16:00+08:00",
+    "address": "杭州市西湖区文三路200号18号楼18单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 1,
+        "unit_price": 219.0
+      },
+      {
+        "product_id": "PRODUCT_002",
+        "product_name": "透气运动T恤",
+        "quantity": 2,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_004",
+    "user_id": "USER_001",
+    "status": "CANCELLED",
+    "status_label": "已取消",
+    "total_amount": 1557.0,
+    "created_at": "2026-11-01T13:13:00+08:00",
+    "address": "北京市朝阳区建国路88号1号楼1单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_010",
+        "product_name": "旅行拉杆箱",
+        "quantity": 2,
+        "unit_price": 699.0
+      },
+      {
+        "product_id": "PRODUCT_014",
+        "product_name": "电热水壶",
+        "quantity": 1,
+        "unit_price": 159.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_005",
+    "user_id": "USER_007",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 359.0,
+    "created_at": "2026-11-09T09:03:00+08:00",
+    "address": "上海市浦东新区张江路100号7号楼7单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 1,
+        "unit_price": 359.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_006",
+    "user_id": "USER_015",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 847.0,
+    "created_at": "2026-10-31T10:38:00+08:00",
+    "address": "广州市天河区体育西路400号15号楼15单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_016",
+        "product_name": "折叠书桌",
+        "quantity": 1,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_017",
+        "product_name": "瑜伽垫",
+        "quantity": 1,
+        "unit_price": 89.0
+      },
+      {
+        "product_id": "PRODUCT_030",
+        "product_name": "羊毛围巾",
+        "quantity": 1,
+        "unit_price": 159.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_007",
+    "user_id": "USER_010",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 129.0,
+    "created_at": "2026-11-14T10:56:00+08:00",
+    "address": "广州市天河区体育西路400号10号楼10单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 1,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_008",
+    "user_id": "USER_004",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 1096.0,
+    "created_at": "2026-11-09T13:13:00+08:00",
+    "address": "成都市武侯区天府大道300号4号楼4单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_008",
+        "product_name": "人体工学鼠标",
+        "quantity": 1,
+        "unit_price": 239.0
+      },
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 1,
+        "unit_price": 359.0
+      },
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 2,
+        "unit_price": 249.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_009",
+    "user_id": "USER_003",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 2155.0,
+    "created_at": "2026-11-08T16:20:00+08:00",
+    "address": "杭州市西湖区文三路200号3号楼3单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 2,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_011",
+        "product_name": "纯棉四件套",
+        "quantity": 2,
+        "unit_price": 499.0
+      },
+      {
+        "product_id": "PRODUCT_008",
+        "product_name": "人体工学鼠标",
+        "quantity": 1,
+        "unit_price": 239.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_010",
+    "user_id": "USER_009",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1198.0,
+    "created_at": "2026-10-26T10:34:00+08:00",
+    "address": "成都市武侯区天府大道300号9号楼9单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 2,
+        "unit_price": 599.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_011",
+    "user_id": "USER_004",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 178.0,
+    "created_at": "2026-10-28T14:56:00+08:00",
+    "address": "成都市武侯区天府大道300号4号楼4单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_017",
+        "product_name": "瑜伽垫",
+        "quantity": 2,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_012",
+    "user_id": "USER_013",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 219.0,
+    "created_at": "2026-11-12T13:10:00+08:00",
+    "address": "杭州市西湖区文三路200号13号楼13单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 1,
+        "unit_price": 219.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_013",
+    "user_id": "USER_009",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 997.0,
+    "created_at": "2026-11-08T19:06:00+08:00",
+    "address": "成都市武侯区天府大道300号9号楼9单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_027",
+        "product_name": "便携蓝牙音箱",
+        "quantity": 2,
+        "unit_price": 349.0
+      },
+      {
+        "product_id": "PRODUCT_018",
+        "product_name": "哑铃套装",
+        "quantity": 1,
+        "unit_price": 299.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_014",
+    "user_id": "USER_008",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 329.0,
+    "created_at": "2026-10-26T20:35:00+08:00",
+    "address": "杭州市西湖区文三路200号8号楼8单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 1,
+        "unit_price": 329.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_015",
+    "user_id": "USER_015",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 658.0,
+    "created_at": "2026-11-02T20:21:00+08:00",
+    "address": "广州市天河区体育西路400号15号楼15单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_016",
+    "user_id": "USER_007",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 258.0,
+    "created_at": "2026-11-21T16:16:00+08:00",
+    "address": "上海市浦东新区张江路100号7号楼7单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 2,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_017",
+    "user_id": "USER_009",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1798.0,
+    "created_at": "2026-11-06T09:00:00+08:00",
+    "address": "成都市武侯区天府大道300号9号楼9单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 2,
+        "unit_price": 899.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_018",
+    "user_id": "USER_006",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 577.0,
+    "created_at": "2026-11-17T17:45:00+08:00",
+    "address": "北京市朝阳区建国路88号6号楼6单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 2,
+        "unit_price": 189.0
+      },
+      {
+        "product_id": "PRODUCT_005",
+        "product_name": "不锈钢保温杯",
+        "quantity": 1,
+        "unit_price": 199.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_019",
+    "user_id": "USER_008",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 898.0,
+    "created_at": "2026-10-29T17:02:00+08:00",
+    "address": "杭州市西湖区文三路200号8号楼8单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_018",
+        "product_name": "哑铃套装",
+        "quantity": 1,
+        "unit_price": 299.0
+      },
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 1,
+        "unit_price": 599.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_020",
+    "user_id": "USER_010",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 957.0,
+    "created_at": "2026-10-28T09:19:00+08:00",
+    "address": "广州市天河区体育西路400号10号楼10单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 1,
+        "unit_price": 359.0
+      },
+      {
+        "product_id": "PRODUCT_018",
+        "product_name": "哑铃套装",
+        "quantity": 2,
+        "unit_price": 299.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_021",
+    "user_id": "USER_007",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 537.0,
+    "created_at": "2026-11-02T19:15:00+08:00",
+    "address": "上海市浦东新区张江路100号7号楼7单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 1,
+        "unit_price": 219.0
+      },
+      {
+        "product_id": "PRODUCT_030",
+        "product_name": "羊毛围巾",
+        "quantity": 2,
+        "unit_price": 159.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_022",
+    "user_id": "USER_005",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 656.0,
+    "created_at": "2026-10-30T21:51:00+08:00",
+    "address": "广州市天河区体育西路400号5号楼5单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 2,
+        "unit_price": 149.0
+      },
+      {
+        "product_id": "PRODUCT_012",
+        "product_name": "记忆棉枕头",
+        "quantity": 1,
+        "unit_price": 169.0
+      },
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 1,
+        "unit_price": 189.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_023",
+    "user_id": "USER_004",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 438.0,
+    "created_at": "2026-10-21T11:47:00+08:00",
+    "address": "成都市武侯区天府大道300号4号楼4单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 2,
+        "unit_price": 219.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_024",
+    "user_id": "USER_017",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 357.0,
+    "created_at": "2026-11-06T11:50:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_026",
+        "product_name": "香薰蜡烛",
+        "quantity": 2,
+        "unit_price": 99.0
+      },
+      {
+        "product_id": "PRODUCT_030",
+        "product_name": "羊毛围巾",
+        "quantity": 1,
+        "unit_price": 159.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_025",
+    "user_id": "USER_006",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1006.0,
+    "created_at": "2026-11-01T16:22:00+08:00",
+    "address": "北京市朝阳区建国路88号6号楼6单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 1,
+        "unit_price": 149.0
+      },
+      {
+        "product_id": "PRODUCT_013",
+        "product_name": "空气炸锅",
+        "quantity": 2,
+        "unit_price": 399.0
+      },
+      {
+        "product_id": "PRODUCT_028",
+        "product_name": "手机支架",
+        "quantity": 1,
+        "unit_price": 59.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_026",
+    "user_id": "USER_018",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 448.0,
+    "created_at": "2026-10-21T19:12:00+08:00",
+    "address": "杭州市西湖区文三路200号18号楼18单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_027",
+        "product_name": "便携蓝牙音箱",
+        "quantity": 1,
+        "unit_price": 349.0
+      },
+      {
+        "product_id": "PRODUCT_026",
+        "product_name": "香薰蜡烛",
+        "quantity": 1,
+        "unit_price": 99.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_027",
+    "user_id": "USER_004",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1157.0,
+    "created_at": "2026-11-11T19:32:00+08:00",
+    "address": "成都市武侯区天府大道300号4号楼4单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_011",
+        "product_name": "纯棉四件套",
+        "quantity": 1,
+        "unit_price": 499.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_028",
+    "user_id": "USER_011",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 607.0,
+    "created_at": "2026-10-27T13:11:00+08:00",
+    "address": "北京市朝阳区建国路88号11号楼11单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 2,
+        "unit_price": 129.0
+      },
+      {
+        "product_id": "PRODUCT_027",
+        "product_name": "便携蓝牙音箱",
+        "quantity": 1,
+        "unit_price": 349.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_029",
+    "user_id": "USER_020",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 1214.0,
+    "created_at": "2026-11-16T18:32:00+08:00",
+    "address": "广州市天河区体育西路400号20号楼20单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      },
+      {
+        "product_id": "PRODUCT_002",
+        "product_name": "透气运动T恤",
+        "quantity": 2,
+        "unit_price": 129.0
+      },
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 2,
+        "unit_price": 149.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_030",
+    "user_id": "USER_018",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 399.0,
+    "created_at": "2026-11-05T09:45:00+08:00",
+    "address": "杭州市西湖区文三路200号18号楼18单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_013",
+        "product_name": "空气炸锅",
+        "quantity": 1,
+        "unit_price": 399.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_031",
+    "user_id": "USER_017",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 777.0,
+    "created_at": "2026-11-16T10:42:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 1,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_017",
+        "product_name": "瑜伽垫",
+        "quantity": 2,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_032",
+    "user_id": "USER_005",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 1247.0,
+    "created_at": "2026-11-21T13:42:00+08:00",
+    "address": "广州市天河区体育西路400号5号楼5单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 1,
+        "unit_price": 249.0
+      },
+      {
+        "product_id": "PRODUCT_011",
+        "product_name": "纯棉四件套",
+        "quantity": 2,
+        "unit_price": 499.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_033",
+    "user_id": "USER_009",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 1397.0,
+    "created_at": "2026-11-01T15:42:00+08:00",
+    "address": "成都市武侯区天府大道300号9号楼9单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_011",
+        "product_name": "纯棉四件套",
+        "quantity": 2,
+        "unit_price": 499.0
+      },
+      {
+        "product_id": "PRODUCT_013",
+        "product_name": "空气炸锅",
+        "quantity": 1,
+        "unit_price": 399.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_034",
+    "user_id": "USER_020",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 307.0,
+    "created_at": "2026-11-14T17:53:00+08:00",
+    "address": "广州市天河区体育西路400号20号楼20单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 1,
+        "unit_price": 129.0
+      },
+      {
+        "product_id": "PRODUCT_024",
+        "product_name": "猫砂盆",
+        "quantity": 2,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_035",
+    "user_id": "USER_015",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1398.0,
+    "created_at": "2026-11-02T15:50:00+08:00",
+    "address": "广州市天河区体育西路400号15号楼15单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_010",
+        "product_name": "旅行拉杆箱",
+        "quantity": 2,
+        "unit_price": 699.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_036",
+    "user_id": "USER_017",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1894.0,
+    "created_at": "2026-11-02T17:30:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 2,
+        "unit_price": 249.0
+      },
+      {
+        "product_id": "PRODUCT_021",
+        "product_name": "儿童绘本套装",
+        "quantity": 2,
+        "unit_price": 199.0
+      },
+      {
+        "product_id": "PRODUCT_011",
+        "product_name": "纯棉四件套",
+        "quantity": 2,
+        "unit_price": 499.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_037",
+    "user_id": "USER_006",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1235.0,
+    "created_at": "2026-11-04T19:19:00+08:00",
+    "address": "北京市朝阳区建国路88号6号楼6单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_006",
+        "product_name": "陶瓷马克杯",
+        "quantity": 2,
+        "unit_price": 39.0
+      },
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 2,
+        "unit_price": 129.0
+      },
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 1,
+        "unit_price": 899.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_038",
+    "user_id": "USER_013",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 99.0,
+    "created_at": "2026-10-29T09:02:00+08:00",
+    "address": "杭州市西湖区文三路200号13号楼13单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_026",
+        "product_name": "香薰蜡烛",
+        "quantity": 1,
+        "unit_price": 99.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_039",
+    "user_id": "USER_015",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 599.0,
+    "created_at": "2026-11-18T15:56:00+08:00",
+    "address": "广州市天河区体育西路400号15号楼15单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_016",
+        "product_name": "折叠书桌",
+        "quantity": 1,
+        "unit_price": 599.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_040",
+    "user_id": "USER_012",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 2554.0,
+    "created_at": "2026-11-04T11:41:00+08:00",
+    "address": "上海市浦东新区张江路100号12号楼12单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 2,
+        "unit_price": 359.0
+      },
+      {
+        "product_id": "PRODUCT_007",
+        "product_name": "机械键盘",
+        "quantity": 2,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 2,
+        "unit_price": 459.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_041",
+    "user_id": "USER_005",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1226.0,
+    "created_at": "2026-10-31T21:44:00+08:00",
+    "address": "广州市天河区体育西路400号5号楼5单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 1,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 2,
+        "unit_price": 219.0
+      },
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 1,
+        "unit_price": 189.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_042",
+    "user_id": "USER_006",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 2026.0,
+    "created_at": "2026-10-28T21:29:00+08:00",
+    "address": "北京市朝阳区建国路88号6号楼6单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_015",
+        "product_name": "人体工学椅",
+        "quantity": 1,
+        "unit_price": 1299.0
+      },
+      {
+        "product_id": "PRODUCT_002",
+        "product_name": "透气运动T恤",
+        "quantity": 1,
+        "unit_price": 129.0
+      },
+      {
+        "product_id": "PRODUCT_018",
+        "product_name": "哑铃套装",
+        "quantity": 2,
+        "unit_price": 299.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_043",
+    "user_id": "USER_006",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1274.0,
+    "created_at": "2026-11-17T11:47:00+08:00",
+    "address": "北京市朝阳区建国路88号6号楼6单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_017",
+        "product_name": "瑜伽垫",
+        "quantity": 2,
+        "unit_price": 89.0
+      },
+      {
+        "product_id": "PRODUCT_018",
+        "product_name": "哑铃套装",
+        "quantity": 2,
+        "unit_price": 299.0
+      },
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 2,
+        "unit_price": 249.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_044",
+    "user_id": "USER_014",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 1957.0,
+    "created_at": "2026-11-20T19:15:00+08:00",
+    "address": "成都市武侯区天府大道300号14号楼14单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_015",
+        "product_name": "人体工学椅",
+        "quantity": 1,
+        "unit_price": 1299.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_045",
+    "user_id": "USER_011",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 3497.0,
+    "created_at": "2026-11-06T14:20:00+08:00",
+    "address": "北京市朝阳区建国路88号11号楼11单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_015",
+        "product_name": "人体工学椅",
+        "quantity": 2,
+        "unit_price": 1299.0
+      },
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 1,
+        "unit_price": 899.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_046",
+    "user_id": "USER_017",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 2236.0,
+    "created_at": "2026-10-24T15:26:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 2,
+        "unit_price": 899.0
+      },
+      {
+        "product_id": "PRODUCT_005",
+        "product_name": "不锈钢保温杯",
+        "quantity": 1,
+        "unit_price": 199.0
+      },
+      {
+        "product_id": "PRODUCT_008",
+        "product_name": "人体工学鼠标",
+        "quantity": 1,
+        "unit_price": 239.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_047",
+    "user_id": "USER_002",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 1897.0,
+    "created_at": "2026-11-02T15:24:00+08:00",
+    "address": "上海市浦东新区张江路100号2号楼2单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_018",
+        "product_name": "哑铃套装",
+        "quantity": 2,
+        "unit_price": 299.0
+      },
+      {
+        "product_id": "PRODUCT_015",
+        "product_name": "人体工学椅",
+        "quantity": 1,
+        "unit_price": 1299.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_048",
+    "user_id": "USER_005",
+    "status": "CANCELLED",
+    "status_label": "已取消",
+    "total_amount": 2175.0,
+    "created_at": "2026-11-11T13:48:00+08:00",
+    "address": "广州市天河区体育西路400号5号楼5单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 2,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 2,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_028",
+        "product_name": "手机支架",
+        "quantity": 1,
+        "unit_price": 59.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_049",
+    "user_id": "USER_018",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 337.0,
+    "created_at": "2026-11-20T12:17:00+08:00",
+    "address": "杭州市西湖区文三路200号18号楼18单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_028",
+        "product_name": "手机支架",
+        "quantity": 2,
+        "unit_price": 59.0
+      },
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 1,
+        "unit_price": 219.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_050",
+    "user_id": "USER_019",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 2396.0,
+    "created_at": "2026-11-14T20:10:00+08:00",
+    "address": "成都市武侯区天府大道300号19号楼19单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_016",
+        "product_name": "折叠书桌",
+        "quantity": 2,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 2,
+        "unit_price": 599.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_051",
+    "user_id": "USER_002",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 557.0,
+    "created_at": "2026-10-21T10:41:00+08:00",
+    "address": "上海市浦东新区张江路100号2号楼2单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_030",
+        "product_name": "羊毛围巾",
+        "quantity": 1,
+        "unit_price": 159.0
+      },
+      {
+        "product_id": "PRODUCT_005",
+        "product_name": "不锈钢保温杯",
+        "quantity": 2,
+        "unit_price": 199.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_052",
+    "user_id": "USER_014",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 457.0,
+    "created_at": "2026-10-23T13:24:00+08:00",
+    "address": "成都市武侯区天府大道300号14号楼14单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_005",
+        "product_name": "不锈钢保温杯",
+        "quantity": 2,
+        "unit_price": 199.0
+      },
+      {
+        "product_id": "PRODUCT_028",
+        "product_name": "手机支架",
+        "quantity": 1,
+        "unit_price": 59.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_053",
+    "user_id": "USER_016",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 3516.0,
+    "created_at": "2026-11-13T13:48:00+08:00",
+    "address": "北京市朝阳区建国路88号16号楼16单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_007",
+        "product_name": "机械键盘",
+        "quantity": 2,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_015",
+        "product_name": "人体工学椅",
+        "quantity": 2,
+        "unit_price": 1299.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_054",
+    "user_id": "USER_001",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 1027.0,
+    "created_at": "2026-10-21T20:34:00+08:00",
+    "address": "北京市朝阳区建国路88号1号楼1单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 1,
+        "unit_price": 329.0
+      },
+      {
+        "product_id": "PRODUCT_027",
+        "product_name": "便携蓝牙音箱",
+        "quantity": 2,
+        "unit_price": 349.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_055",
+    "user_id": "USER_017",
+    "status": "CANCELLED",
+    "status_label": "已取消",
+    "total_amount": 169.0,
+    "created_at": "2026-10-24T21:41:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_012",
+        "product_name": "记忆棉枕头",
+        "quantity": 1,
+        "unit_price": 169.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_056",
+    "user_id": "USER_018",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 189.0,
+    "created_at": "2026-11-04T12:53:00+08:00",
+    "address": "杭州市西湖区文三路200号18号楼18单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 1,
+        "unit_price": 189.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_057",
+    "user_id": "USER_020",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 249.0,
+    "created_at": "2026-11-04T11:30:00+08:00",
+    "address": "广州市天河区体育西路400号20号楼20单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 1,
+        "unit_price": 249.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_058",
+    "user_id": "USER_007",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 1934.0,
+    "created_at": "2026-10-30T18:38:00+08:00",
+    "address": "上海市浦东新区张江路100号7号楼7单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 2,
+        "unit_price": 149.0
+      },
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 2,
+        "unit_price": 359.0
+      },
+      {
+        "product_id": "PRODUCT_007",
+        "product_name": "机械键盘",
+        "quantity": 2,
+        "unit_price": 459.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_059",
+    "user_id": "USER_012",
+    "status": "CANCELLED",
+    "status_label": "已取消",
+    "total_amount": 946.0,
+    "created_at": "2026-10-21T13:36:00+08:00",
+    "address": "上海市浦东新区张江路100号12号楼12单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 1,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 2,
+        "unit_price": 149.0
+      },
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 1,
+        "unit_price": 189.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_060",
+    "user_id": "USER_013",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 1017.0,
+    "created_at": "2026-10-26T20:49:00+08:00",
+    "address": "杭州市西湖区文三路200号13号楼13单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_030",
+        "product_name": "羊毛围巾",
+        "quantity": 1,
+        "unit_price": 159.0
+      },
+      {
+        "product_id": "PRODUCT_013",
+        "product_name": "空气炸锅",
+        "quantity": 1,
+        "unit_price": 399.0
+      },
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 1,
+        "unit_price": 459.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_061",
+    "user_id": "USER_001",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 188.0,
+    "created_at": "2026-11-11T17:27:00+08:00",
+    "address": "北京市朝阳区建国路88号1号楼1单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_028",
+        "product_name": "手机支架",
+        "quantity": 1,
+        "unit_price": 59.0
+      },
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 1,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_062",
+    "user_id": "USER_009",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 1415.0,
+    "created_at": "2026-11-20T10:27:00+08:00",
+    "address": "成都市武侯区天府大道300号9号楼9单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_012",
+        "product_name": "记忆棉枕头",
+        "quantity": 2,
+        "unit_price": 169.0
+      },
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 1,
+        "unit_price": 899.0
+      },
+      {
+        "product_id": "PRODUCT_017",
+        "product_name": "瑜伽垫",
+        "quantity": 2,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_063",
+    "user_id": "USER_002",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 617.0,
+    "created_at": "2026-11-16T11:46:00+08:00",
+    "address": "上海市浦东新区张江路100号2号楼2单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_021",
+        "product_name": "儿童绘本套装",
+        "quantity": 2,
+        "unit_price": 199.0
+      },
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 1,
+        "unit_price": 219.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_064",
+    "user_id": "USER_010",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1554.0,
+    "created_at": "2026-11-06T14:54:00+08:00",
+    "address": "广州市天河区体育西路400号10号楼10单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_021",
+        "product_name": "儿童绘本套装",
+        "quantity": 2,
+        "unit_price": 199.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      },
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 2,
+        "unit_price": 249.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_065",
+    "user_id": "USER_011",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 349.0,
+    "created_at": "2026-11-06T16:15:00+08:00",
+    "address": "北京市朝阳区建国路88号11号楼11单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_027",
+        "product_name": "便携蓝牙音箱",
+        "quantity": 1,
+        "unit_price": 349.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_066",
+    "user_id": "USER_006",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1216.0,
+    "created_at": "2026-10-21T16:54:00+08:00",
+    "address": "北京市朝阳区建国路88号6号楼6单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 2,
+        "unit_price": 359.0
+      },
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 2,
+        "unit_price": 249.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_067",
+    "user_id": "USER_020",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1237.0,
+    "created_at": "2026-11-05T14:17:00+08:00",
+    "address": "广州市天河区体育西路400号20号楼20单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_006",
+        "product_name": "陶瓷马克杯",
+        "quantity": 1,
+        "unit_price": 39.0
+      },
+      {
+        "product_id": "PRODUCT_016",
+        "product_name": "折叠书桌",
+        "quantity": 2,
+        "unit_price": 599.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_068",
+    "user_id": "USER_020",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 1007.0,
+    "created_at": "2026-11-04T20:26:00+08:00",
+    "address": "广州市天河区体育西路400号20号楼20单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 1,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_029",
+        "product_name": "经典帆布鞋",
+        "quantity": 1,
+        "unit_price": 219.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 1,
+        "unit_price": 329.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_069",
+    "user_id": "USER_019",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 677.0,
+    "created_at": "2026-11-20T16:50:00+08:00",
+    "address": "成都市武侯区天府大道300号19号楼19单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_018",
+        "product_name": "哑铃套装",
+        "quantity": 1,
+        "unit_price": 299.0
+      },
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 2,
+        "unit_price": 189.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_070",
+    "user_id": "USER_016",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1798.0,
+    "created_at": "2026-11-03T15:44:00+08:00",
+    "address": "北京市朝阳区建国路88号16号楼16单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 2,
+        "unit_price": 899.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_071",
+    "user_id": "USER_018",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1398.0,
+    "created_at": "2026-11-19T17:33:00+08:00",
+    "address": "杭州市西湖区文三路200号18号楼18单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_010",
+        "product_name": "旅行拉杆箱",
+        "quantity": 2,
+        "unit_price": 699.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_072",
+    "user_id": "USER_017",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 496.0,
+    "created_at": "2026-11-18T13:19:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_014",
+        "product_name": "电热水壶",
+        "quantity": 2,
+        "unit_price": 159.0
+      },
+      {
+        "product_id": "PRODUCT_024",
+        "product_name": "猫砂盆",
+        "quantity": 2,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_073",
+    "user_id": "USER_009",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 537.0,
+    "created_at": "2026-10-27T20:34:00+08:00",
+    "address": "成都市武侯区天府大道300号9号楼9单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_008",
+        "product_name": "人体工学鼠标",
+        "quantity": 1,
+        "unit_price": 239.0
+      },
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 2,
+        "unit_price": 149.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_074",
+    "user_id": "USER_013",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 1174.0,
+    "created_at": "2026-10-26T12:18:00+08:00",
+    "address": "杭州市西湖区文三路200号13号楼13单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_006",
+        "product_name": "陶瓷马克杯",
+        "quantity": 2,
+        "unit_price": 39.0
+      },
+      {
+        "product_id": "PRODUCT_007",
+        "product_name": "机械键盘",
+        "quantity": 2,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_024",
+        "product_name": "猫砂盆",
+        "quantity": 2,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_075",
+    "user_id": "USER_010",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 169.0,
+    "created_at": "2026-11-08T09:45:00+08:00",
+    "address": "广州市天河区体育西路400号10号楼10单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_012",
+        "product_name": "记忆棉枕头",
+        "quantity": 1,
+        "unit_price": 169.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_076",
+    "user_id": "USER_019",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 986.0,
+    "created_at": "2026-11-20T10:55:00+08:00",
+    "address": "成都市武侯区天府大道300号19号楼19单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_005",
+        "product_name": "不锈钢保温杯",
+        "quantity": 1,
+        "unit_price": 199.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      },
+      {
+        "product_id": "PRODUCT_002",
+        "product_name": "透气运动T恤",
+        "quantity": 1,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_077",
+    "user_id": "USER_003",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 718.0,
+    "created_at": "2026-11-19T16:28:00+08:00",
+    "address": "杭州市西湖区文三路200号3号楼3单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 2,
+        "unit_price": 359.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_078",
+    "user_id": "USER_012",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 336.0,
+    "created_at": "2026-10-27T10:25:00+08:00",
+    "address": "上海市浦东新区张江路100号12号楼12单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_006",
+        "product_name": "陶瓷马克杯",
+        "quantity": 2,
+        "unit_price": 39.0
+      },
+      {
+        "product_id": "PRODUCT_002",
+        "product_name": "透气运动T恤",
+        "quantity": 2,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_079",
+    "user_id": "USER_008",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1258.0,
+    "created_at": "2026-10-29T21:36:00+08:00",
+    "address": "杭州市西湖区文三路200号8号楼8单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 1,
+        "unit_price": 899.0
+      },
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 1,
+        "unit_price": 359.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_080",
+    "user_id": "USER_020",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1377.0,
+    "created_at": "2026-11-03T21:33:00+08:00",
+    "address": "广州市天河区体育西路400号20号楼20单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_003",
+        "product_name": "降噪蓝牙耳机",
+        "quantity": 1,
+        "unit_price": 899.0
+      },
+      {
+        "product_id": "PRODUCT_008",
+        "product_name": "人体工学鼠标",
+        "quantity": 2,
+        "unit_price": 239.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_081",
+    "user_id": "USER_003",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 2916.0,
+    "created_at": "2026-11-16T13:36:00+08:00",
+    "address": "杭州市西湖区文三路200号3号楼3单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_015",
+        "product_name": "人体工学椅",
+        "quantity": 2,
+        "unit_price": 1299.0
+      },
+      {
+        "product_id": "PRODUCT_030",
+        "product_name": "羊毛围巾",
+        "quantity": 2,
+        "unit_price": 159.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_082",
+    "user_id": "USER_014",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 467.0,
+    "created_at": "2026-11-05T19:05:00+08:00",
+    "address": "成都市武侯区天府大道300号14号楼14单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_002",
+        "product_name": "透气运动T恤",
+        "quantity": 1,
+        "unit_price": 129.0
+      },
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 1,
+        "unit_price": 249.0
+      },
+      {
+        "product_id": "PRODUCT_024",
+        "product_name": "猫砂盆",
+        "quantity": 1,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_083",
+    "user_id": "USER_006",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 239.0,
+    "created_at": "2026-10-24T11:00:00+08:00",
+    "address": "北京市朝阳区建国路88号6号楼6单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_008",
+        "product_name": "人体工学鼠标",
+        "quantity": 1,
+        "unit_price": 239.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_084",
+    "user_id": "USER_013",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 3516.0,
+    "created_at": "2026-10-22T12:18:00+08:00",
+    "address": "杭州市西湖区文三路200号13号楼13单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_015",
+        "product_name": "人体工学椅",
+        "quantity": 2,
+        "unit_price": 1299.0
+      },
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 2,
+        "unit_price": 459.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_085",
+    "user_id": "USER_003",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 1916.0,
+    "created_at": "2026-11-05T21:50:00+08:00",
+    "address": "杭州市西湖区文三路200号3号楼3单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_010",
+        "product_name": "旅行拉杆箱",
+        "quantity": 2,
+        "unit_price": 699.0
+      },
+      {
+        "product_id": "PRODUCT_023",
+        "product_name": "宠物自动喂食器",
+        "quantity": 1,
+        "unit_price": 459.0
+      },
+      {
+        "product_id": "PRODUCT_028",
+        "product_name": "手机支架",
+        "quantity": 1,
+        "unit_price": 59.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_086",
+    "user_id": "USER_012",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 716.0,
+    "created_at": "2026-11-03T19:09:00+08:00",
+    "address": "上海市浦东新区张江路100号12号楼12单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 1,
+        "unit_price": 359.0
+      },
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 2,
+        "unit_price": 129.0
+      },
+      {
+        "product_id": "PRODUCT_026",
+        "product_name": "香薰蜡烛",
+        "quantity": 1,
+        "unit_price": 99.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_087",
+    "user_id": "USER_017",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 548.0,
+    "created_at": "2026-10-30T21:19:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_027",
+        "product_name": "便携蓝牙音箱",
+        "quantity": 1,
+        "unit_price": 349.0
+      },
+      {
+        "product_id": "PRODUCT_005",
+        "product_name": "不锈钢保温杯",
+        "quantity": 1,
+        "unit_price": 199.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_088",
+    "user_id": "USER_004",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1235.0,
+    "created_at": "2026-11-18T20:19:00+08:00",
+    "address": "成都市武侯区天府大道300号4号楼4单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_024",
+        "product_name": "猫砂盆",
+        "quantity": 2,
+        "unit_price": 89.0
+      },
+      {
+        "product_id": "PRODUCT_027",
+        "product_name": "便携蓝牙音箱",
+        "quantity": 2,
+        "unit_price": 349.0
+      },
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 1,
+        "unit_price": 359.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_089",
+    "user_id": "USER_017",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 1545.0,
+    "created_at": "2026-10-22T15:47:00+08:00",
+    "address": "上海市浦东新区张江路100号17号楼17单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_013",
+        "product_name": "空气炸锅",
+        "quantity": 2,
+        "unit_price": 399.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      },
+      {
+        "product_id": "PRODUCT_017",
+        "product_name": "瑜伽垫",
+        "quantity": 1,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_090",
+    "user_id": "USER_010",
+    "status": "CANCELLED",
+    "status_label": "已取消",
+    "total_amount": 578.0,
+    "created_at": "2026-11-03T19:53:00+08:00",
+    "address": "广州市天河区体育西路400号10号楼10单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_020",
+        "product_name": "电动牙刷",
+        "quantity": 1,
+        "unit_price": 249.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 1,
+        "unit_price": 329.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_091",
+    "user_id": "USER_003",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1506.0,
+    "created_at": "2026-11-19T17:41:00+08:00",
+    "address": "杭州市西湖区文三路200号3号楼3单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_019",
+        "product_name": "护肤保湿套装",
+        "quantity": 2,
+        "unit_price": 359.0
+      },
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 1,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 1,
+        "unit_price": 189.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_092",
+    "user_id": "USER_011",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 817.0,
+    "created_at": "2026-11-20T10:30:00+08:00",
+    "address": "北京市朝阳区建国路88号11号楼11单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_030",
+        "product_name": "羊毛围巾",
+        "quantity": 1,
+        "unit_price": 159.0
+      },
+      {
+        "product_id": "PRODUCT_009",
+        "product_name": "双肩通勤包",
+        "quantity": 2,
+        "unit_price": 329.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_093",
+    "user_id": "USER_014",
+    "status": "COMPLETED",
+    "status_label": "已完成",
+    "total_amount": 817.0,
+    "created_at": "2026-10-30T14:26:00+08:00",
+    "address": "成都市武侯区天府大道300号14号楼14单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_014",
+        "product_name": "电热水壶",
+        "quantity": 2,
+        "unit_price": 159.0
+      },
+      {
+        "product_id": "PRODUCT_011",
+        "product_name": "纯棉四件套",
+        "quantity": 1,
+        "unit_price": 499.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_094",
+    "user_id": "USER_016",
+    "status": "PAID",
+    "status_label": "已付款待发货",
+    "total_amount": 2155.0,
+    "created_at": "2026-10-25T14:16:00+08:00",
+    "address": "北京市朝阳区建国路88号16号楼16单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_016",
+        "product_name": "折叠书桌",
+        "quantity": 2,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_010",
+        "product_name": "旅行拉杆箱",
+        "quantity": 1,
+        "unit_price": 699.0
+      },
+      {
+        "product_id": "PRODUCT_022",
+        "product_name": "科幻小说三部曲",
+        "quantity": 2,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_095",
+    "user_id": "USER_005",
+    "status": "PENDING_PAYMENT",
+    "status_label": "待付款",
+    "total_amount": 487.0,
+    "created_at": "2026-11-18T15:03:00+08:00",
+    "address": "广州市天河区体育西路400号5号楼5单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 2,
+        "unit_price": 149.0
+      },
+      {
+        "product_id": "PRODUCT_025",
+        "product_name": "桌面护眼台灯",
+        "quantity": 1,
+        "unit_price": 189.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_096",
+    "user_id": "USER_001",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 178.0,
+    "created_at": "2026-11-20T19:28:00+08:00",
+    "address": "北京市朝阳区建国路88号1号楼1单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_017",
+        "product_name": "瑜伽垫",
+        "quantity": 2,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_097",
+    "user_id": "USER_004",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 918.0,
+    "created_at": "2026-10-28T13:28:00+08:00",
+    "address": "成都市武侯区天府大道300号4号楼4单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_007",
+        "product_name": "机械键盘",
+        "quantity": 2,
+        "unit_price": 459.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_098",
+    "user_id": "USER_014",
+    "status": "DELIVERED",
+    "status_label": "已送达",
+    "total_amount": 1946.0,
+    "created_at": "2026-10-20T17:26:00+08:00",
+    "address": "成都市武侯区天府大道300号14号楼14单元（备选：公司前台代收）",
+    "items": [
+      {
+        "product_id": "PRODUCT_016",
+        "product_name": "折叠书桌",
+        "quantity": 1,
+        "unit_price": 599.0
+      },
+      {
+        "product_id": "PRODUCT_004",
+        "product_name": "无线充电器",
+        "quantity": 1,
+        "unit_price": 149.0
+      },
+      {
+        "product_id": "PRODUCT_001",
+        "product_name": "轻量跑步鞋",
+        "quantity": 2,
+        "unit_price": 599.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_099",
+    "user_id": "USER_004",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 239.0,
+    "created_at": "2026-11-18T10:41:00+08:00",
+    "address": "成都市武侯区天府大道300号4号楼4单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_008",
+        "product_name": "人体工学鼠标",
+        "quantity": 1,
+        "unit_price": 239.0
+      }
+    ]
+  },
+  {
+    "id": "ORDER_100",
+    "user_id": "USER_001",
+    "status": "SHIPPED",
+    "status_label": "已发货",
+    "total_amount": 1198.0,
+    "created_at": "2026-11-21T20:17:00+08:00",
+    "address": "北京市朝阳区建国路88号1号楼1单元",
+    "items": [
+      {
+        "product_id": "PRODUCT_016",
+        "product_name": "折叠书桌",
+        "quantity": 2,
+        "unit_price": 599.0
+      }
+    ]
+  }
+]

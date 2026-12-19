@@ -1,0 +1,122 @@
+[
+  {
+    "id": "USER_001",
+    "name": "王小明",
+    "phone_masked": "139****01",
+    "default_address": "北京市朝阳区建国路88号1号楼1单元"
+  },
+  {
+    "id": "USER_002",
+    "name": "李思思",
+    "phone_masked": "150****02",
+    "default_address": "上海市浦东新区张江路100号2号楼2单元"
+  },
+  {
+    "id": "USER_003",
+    "name": "张伟",
+    "phone_masked": "151****03",
+    "default_address": "杭州市西湖区文三路200号3号楼3单元"
+  },
+  {
+    "id": "USER_004",
+    "name": "刘洋",
+    "phone_masked": "186****04",
+    "default_address": "成都市武侯区天府大道300号4号楼4单元"
+  },
+  {
+    "id": "USER_005",
+    "name": "陈静",
+    "phone_masked": "187****05",
+    "default_address": "广州市天河区体育西路400号5号楼5单元"
+  },
+  {
+    "id": "USER_006",
+    "name": "杨帆",
+    "phone_masked": "135****06",
+    "default_address": "北京市朝阳区建国路88号6号楼6单元"
+  },
+  {
+    "id": "USER_007",
+    "name": "赵磊",
+    "phone_masked": "136****07",
+    "default_address": "上海市浦东新区张江路100号7号楼7单元"
+  },
+  {
+    "id": "USER_008",
+    "name": "黄敏",
+    "phone_masked": "138****08",
+    "default_address": "杭州市西湖区文三路200号8号楼8单元"
+  },
+  {
+    "id": "USER_009",
+    "name": "周杰",
+    "phone_masked": "139****09",
+    "default_address": "成都市武侯区天府大道300号9号楼9单元"
+  },
+  {
+    "id": "USER_010",
+    "name": "吴倩",
+    "phone_masked": "150****10",
+    "default_address": "广州市天河区体育西路400号10号楼10单元"
+  },
+  {
+    "id": "USER_011",
+    "name": "徐强",
+    "phone_masked": "151****11",
+    "default_address": "北京市朝阳区建国路88号11号楼11单元"
+  },
+  {
+    "id": "USER_012",
+    "name": "孙丽",
+    "phone_masked": "186****12",
+    "default_address": "上海市浦东新区张江路100号12号楼12单元"
+  },
+  {
+    "id": "USER_013",
+    "name": "马超",
+    "phone_masked": "187****13",
+    "default_address": "杭州市西湖区文三路200号13号楼13单元"
+  },
+  {
+    "id": "USER_014",
+    "name": "朱婷",
+    "phone_masked": "135****14",
+    "default_address": "成都市武侯区天府大道300号14号楼14单元"
+  },
+  {
+    "id": "USER_015",
+    "name": "胡军",
+    "phone_masked": "136****15",
+    "default_address": "广州市天河区体育西路400号15号楼15单元"
+  },
+  {
+    "id": "USER_016",
+    "name": "郭雪",
+    "phone_masked": "138****16",
+    "default_address": "北京市朝阳区建国路88号16号楼16单元"
+  },
+  {
+    "id": "USER_017",
+    "name": "何平",
+    "phone_masked": "139****17",
+    "default_address": "上海市浦东新区张江路100号17号楼17单元"
+  },
+  {
+    "id": "USER_018",
+    "name": "高远",
+    "phone_masked": "150****18",
+    "default_address": "杭州市西湖区文三路200号18号楼18单元"
+  },
+  {
+    "id": "USER_019",
+    "name": "林晓",
+    "phone_masked": "151****19",
+    "default_address": "成都市武侯区天府大道300号19号楼19单元"
+  },
+  {
+    "id": "USER_020",
+    "name": "罗琳",
+    "phone_masked": "186****20",
+    "default_address": "广州市天河区体育西路400号20号楼20单元"
+  }
+]

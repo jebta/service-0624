@@ -22,7 +22,7 @@ class ActionDefinition:
     path_template: str
     resource_type: str | None = None  # resource_id(订单 or 商品)
 
-    def build_page(self, resource_id: str | None) -> dict[str, Any]:
+    def build_page(self, resource_id: str | None = None) -> dict[str, Any]:
         """
         构建业务需要写操作的按钮信息
         """

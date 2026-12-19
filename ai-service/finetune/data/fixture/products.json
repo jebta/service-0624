@@ -1,0 +1,452 @@
+[
+  {
+    "id": "PRODUCT_001",
+    "name": "轻量跑步鞋",
+    "category": "运动鞋服",
+    "price": 599.0,
+    "stock": 168,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "轻量跑步鞋，运动鞋服类目热销商品。",
+    "specs": {
+      "尺码": "38-45",
+      "颜色": "黑色/白色/灰色",
+      "材质": "网面+橡胶"
+    }
+  },
+  {
+    "id": "PRODUCT_002",
+    "name": "透气运动T恤",
+    "category": "运动鞋服",
+    "price": 129.0,
+    "stock": 33,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "透气运动T恤，运动鞋服类目热销商品。",
+    "specs": {
+      "尺码": "38-45",
+      "颜色": "黑色/白色/灰色",
+      "材质": "网面+橡胶"
+    }
+  },
+  {
+    "id": "PRODUCT_003",
+    "name": "降噪蓝牙耳机",
+    "category": "数码配件",
+    "price": 899.0,
+    "stock": 11,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "降噪蓝牙耳机，数码配件类目热销商品。",
+    "specs": {
+      "颜色": "黑色/白色",
+      "保修": "一年",
+      "接口": "USB-C"
+    }
+  },
+  {
+    "id": "PRODUCT_004",
+    "name": "无线充电器",
+    "category": "数码配件",
+    "price": 149.0,
+    "stock": 194,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "无线充电器，数码配件类目热销商品。",
+    "specs": {
+      "颜色": "黑色/白色",
+      "保修": "一年",
+      "接口": "USB-C"
+    }
+  },
+  {
+    "id": "PRODUCT_005",
+    "name": "不锈钢保温杯",
+    "category": "生活用品",
+    "price": 199.0,
+    "stock": 75,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "不锈钢保温杯，生活用品类目热销商品。",
+    "specs": {
+      "容量": "500ml",
+      "材质": "不锈钢/陶瓷",
+      "适用": "日常"
+    }
+  },
+  {
+    "id": "PRODUCT_006",
+    "name": "陶瓷马克杯",
+    "category": "生活用品",
+    "price": 39.0,
+    "stock": 67,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "陶瓷马克杯，生活用品类目热销商品。",
+    "specs": {
+      "容量": "500ml",
+      "材质": "不锈钢/陶瓷",
+      "适用": "日常"
+    }
+  },
+  {
+    "id": "PRODUCT_007",
+    "name": "机械键盘",
+    "category": "数码配件",
+    "price": 459.0,
+    "stock": 62,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "机械键盘，数码配件类目热销商品。",
+    "specs": {
+      "颜色": "黑色/白色",
+      "保修": "一年",
+      "接口": "USB-C"
+    }
+  },
+  {
+    "id": "PRODUCT_008",
+    "name": "人体工学鼠标",
+    "category": "数码配件",
+    "price": 239.0,
+    "stock": 40,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "人体工学鼠标，数码配件类目热销商品。",
+    "specs": {
+      "颜色": "黑色/白色",
+      "保修": "一年",
+      "接口": "USB-C"
+    }
+  },
+  {
+    "id": "PRODUCT_009",
+    "name": "双肩通勤包",
+    "category": "箱包",
+    "price": 329.0,
+    "stock": 193,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "双肩通勤包，箱包类目热销商品。",
+    "specs": {
+      "尺寸": "20/24/28寸",
+      "材质": "ABS+PC",
+      "颜色": "黑色/银色"
+    }
+  },
+  {
+    "id": "PRODUCT_010",
+    "name": "旅行拉杆箱",
+    "category": "箱包",
+    "price": 699.0,
+    "stock": 31,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "旅行拉杆箱，箱包类目热销商品。",
+    "specs": {
+      "尺寸": "20/24/28寸",
+      "材质": "ABS+PC",
+      "颜色": "黑色/银色"
+    }
+  },
+  {
+    "id": "PRODUCT_011",
+    "name": "纯棉四件套",
+    "category": "家纺",
+    "price": 499.0,
+    "stock": 178,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "纯棉四件套，家纺类目热销商品。",
+    "specs": {
+      "尺寸": "1.5m/1.8m",
+      "材质": "纯棉",
+      "颜色": "米白/灰色"
+    }
+  },
+  {
+    "id": "PRODUCT_012",
+    "name": "记忆棉枕头",
+    "category": "家纺",
+    "price": 169.0,
+    "stock": 194,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "记忆棉枕头，家纺类目热销商品。",
+    "specs": {
+      "尺寸": "1.5m/1.8m",
+      "材质": "纯棉",
+      "颜色": "米白/灰色"
+    }
+  },
+  {
+    "id": "PRODUCT_013",
+    "name": "空气炸锅",
+    "category": "厨房电器",
+    "price": 399.0,
+    "stock": 144,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "空气炸锅，厨房电器类目热销商品。",
+    "specs": {
+      "容量": "4L",
+      "功率": "1500W",
+      "保修": "一年"
+    }
+  },
+  {
+    "id": "PRODUCT_014",
+    "name": "电热水壶",
+    "category": "厨房电器",
+    "price": 159.0,
+    "stock": 27,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "电热水壶，厨房电器类目热销商品。",
+    "specs": {
+      "容量": "4L",
+      "功率": "1500W",
+      "保修": "一年"
+    }
+  },
+  {
+    "id": "PRODUCT_015",
+    "name": "人体工学椅",
+    "category": "家具",
+    "price": 1299.0,
+    "stock": 156,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "人体工学椅，家具类目热销商品。",
+    "specs": {
+      "颜色": "原木色/黑色",
+      "承重": "120kg",
+      "安装": "需自行安装"
+    }
+  },
+  {
+    "id": "PRODUCT_016",
+    "name": "折叠书桌",
+    "category": "家具",
+    "price": 599.0,
+    "stock": 0,
+    "status": "OFF_SALE",
+    "status_label": "已下架",
+    "description": "折叠书桌，家具类目热销商品。",
+    "specs": {
+      "颜色": "原木色/黑色",
+      "承重": "120kg",
+      "安装": "需自行安装"
+    }
+  },
+  {
+    "id": "PRODUCT_017",
+    "name": "瑜伽垫",
+    "category": "运动鞋服",
+    "price": 89.0,
+    "stock": 13,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "瑜伽垫，运动鞋服类目热销商品。",
+    "specs": {
+      "尺码": "38-45",
+      "颜色": "黑色/白色/灰色",
+      "材质": "网面+橡胶"
+    }
+  },
+  {
+    "id": "PRODUCT_018",
+    "name": "哑铃套装",
+    "category": "运动鞋服",
+    "price": 299.0,
+    "stock": 12,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "哑铃套装，运动鞋服类目热销商品。",
+    "specs": {
+      "尺码": "38-45",
+      "颜色": "黑色/白色/灰色",
+      "材质": "网面+橡胶"
+    }
+  },
+  {
+    "id": "PRODUCT_019",
+    "name": "护肤保湿套装",
+    "category": "美妆个护",
+    "price": 359.0,
+    "stock": 28,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "护肤保湿套装，美妆个护类目热销商品。",
+    "specs": {
+      "规格": "套装",
+      "适用肤质": "通用",
+      "保质期": "三年"
+    }
+  },
+  {
+    "id": "PRODUCT_020",
+    "name": "电动牙刷",
+    "category": "美妆个护",
+    "price": 249.0,
+    "stock": 60,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "电动牙刷，美妆个护类目热销商品。",
+    "specs": {
+      "规格": "套装",
+      "适用肤质": "通用",
+      "保质期": "三年"
+    }
+  },
+  {
+    "id": "PRODUCT_021",
+    "name": "儿童绘本套装",
+    "category": "图书",
+    "price": 199.0,
+    "stock": 64,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "儿童绘本套装，图书类目热销商品。",
+    "specs": {
+      "装帧": "平装",
+      "语言": "中文",
+      "适读年龄": "6岁以上"
+    }
+  },
+  {
+    "id": "PRODUCT_022",
+    "name": "科幻小说三部曲",
+    "category": "图书",
+    "price": 129.0,
+    "stock": 134,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "科幻小说三部曲，图书类目热销商品。",
+    "specs": {
+      "装帧": "平装",
+      "语言": "中文",
+      "适读年龄": "6岁以上"
+    }
+  },
+  {
+    "id": "PRODUCT_023",
+    "name": "宠物自动喂食器",
+    "category": "生活用品",
+    "price": 459.0,
+    "stock": 159,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "宠物自动喂食器，生活用品类目热销商品。",
+    "specs": {
+      "容量": "500ml",
+      "材质": "不锈钢/陶瓷",
+      "适用": "日常"
+    }
+  },
+  {
+    "id": "PRODUCT_024",
+    "name": "猫砂盆",
+    "category": "生活用品",
+    "price": 89.0,
+    "stock": 11,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "猫砂盆，生活用品类目热销商品。",
+    "specs": {
+      "容量": "500ml",
+      "材质": "不锈钢/陶瓷",
+      "适用": "日常"
+    }
+  },
+  {
+    "id": "PRODUCT_025",
+    "name": "桌面护眼台灯",
+    "category": "家居",
+    "price": 189.0,
+    "stock": 148,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "桌面护眼台灯，家居类目热销商品。",
+    "specs": {
+      "颜色": "暖白",
+      "材质": "ABS/玻璃",
+      "尺寸": "标准"
+    }
+  },
+  {
+    "id": "PRODUCT_026",
+    "name": "香薰蜡烛",
+    "category": "家居",
+    "price": 99.0,
+    "stock": 0,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "香薰蜡烛，家居类目热销商品。",
+    "specs": {
+      "颜色": "暖白",
+      "材质": "ABS/玻璃",
+      "尺寸": "标准"
+    }
+  },
+  {
+    "id": "PRODUCT_027",
+    "name": "便携蓝牙音箱",
+    "category": "数码配件",
+    "price": 349.0,
+    "stock": 188,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "便携蓝牙音箱，数码配件类目热销商品。",
+    "specs": {
+      "颜色": "黑色/白色",
+      "保修": "一年",
+      "接口": "USB-C"
+    }
+  },
+  {
+    "id": "PRODUCT_028",
+    "name": "手机支架",
+    "category": "数码配件",
+    "price": 59.0,
+    "stock": 171,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "手机支架，数码配件类目热销商品。",
+    "specs": {
+      "颜色": "黑色/白色",
+      "保修": "一年",
+      "接口": "USB-C"
+    }
+  },
+  {
+    "id": "PRODUCT_029",
+    "name": "经典帆布鞋",
+    "category": "运动鞋服",
+    "price": 219.0,
+    "stock": 184,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "经典帆布鞋，运动鞋服类目热销商品。",
+    "specs": {
+      "尺码": "38-45",
+      "颜色": "黑色/白色/灰色",
+      "材质": "网面+橡胶"
+    }
+  },
+  {
+    "id": "PRODUCT_030",
+    "name": "羊毛围巾",
+    "category": "服饰",
+    "price": 159.0,
+    "stock": 144,
+    "status": "ON_SALE",
+    "status_label": "在售",
+    "description": "羊毛围巾，服饰类目热销商品。",
+    "specs": {
+      "尺码": "均码",
+      "材质": "羊毛混纺",
+      "颜色": "驼色/灰色"
+    }
+  }
+]

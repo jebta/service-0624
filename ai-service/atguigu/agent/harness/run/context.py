@@ -16,6 +16,7 @@ class AgentRunContext:
      上下文，不会改变
     """
     access_token: str  # 工具执行的时候要用（调用电商服务，要求提供认证信息）
+    user_id: str  # fixture 评测模式用于定位合成世界中的用户
     trace_id: str  # 工具执行的时候要用（工具结果要保存到agent_tool_call表中）
 
 

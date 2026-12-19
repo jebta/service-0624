@@ -81,8 +81,10 @@ class AgentExecutor:
         jev_output_tokens = 0
         try:
             # 1. Jev 前置检查：识别转人工/愤怒情绪，并预选领域技能
-            need_handoff, skill_code, jev_input_tokens, jev_output_tokens = await check_input(payload.messages)
-            if need_handoff:
+            need_handoff, skill_code, jev_input_tokens, jev_output_tokens = False, None, 0, 0
+            if self._settings.jev_enabled:
+                need_handoff, skill_code, jev_input_tokens, jev_output_tokens = await check_input(payload.messages)
+            if need_handoff and self._settings.jev_handoff_enabled:
                 return build_result(
                     ReplyType.REQUEST_HANDOFF,
                     reply_text="已收到您的诉求，正在为您转接人工客服优先处理，请稍候。",
@@ -95,6 +97,7 @@ class AgentExecutor:
             # 2.构建上下文
             context = AgentRunContext(
                 access_token=current_user.access_token,
+                user_id=current_user.user_id,
                 trace_id=agent_trace.id
             )
 

@@ -1,0 +1,9 @@
+# 训练环境依赖（与 ai-service 运行时分离）
+# Blackwell（RTX 6000D / RTX PRO 6000）需要 CUDA 12.8 对应的 torch 2.7+
+# transformers 5.x 移除了 TrainingArguments(warmup_ratio=...)，本脚本按 4.51+ 编写
+torch>=2.7
+transformers>=4.51,<5
+peft>=0.13
+bitsandbytes>=0.46
+accelerate>=1.0
+pyyaml>=6.0

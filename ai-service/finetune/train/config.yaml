@@ -1,0 +1,39 @@
+model_name_or_path: Qwen/Qwen3-32B
+train_file: finetune/data/out/final/train.jsonl
+val_file: finetune/data/out/final/val.jsonl
+tools_file: finetune/data/out/tools.json
+output_dir: finetune/outputs/qwen3-32b-cs-lora
+
+max_seq_length: 6144
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 1
+max_steps: -1
+warmup_ratio: 0.03
+lr_scheduler_type: cosine
+logging_steps: 10
+save_steps: 200
+eval_steps: 200
+save_total_limit: 3
+bf16: true
+gradient_checkpointing: true
+seed: 42
+
+use_4bit: true
+bnb_4bit_quant_type: nf4
+bnb_4bit_use_double_quant: true
+bnb_4bit_compute_dtype: bfloat16
+
+lora_r: 64
+lora_alpha: 128
+lora_dropout: 0.05
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj

@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "products": 30,
+  "users": 20,
+  "orders": 100,
+  "logistics": 68,
+  "after_sales": 20,
+  "policies": 5,
+  "edge_cases": {
+    "orders_without_logistics": [
+      "ORDER_002",
+      "ORDER_017",
+      "ORDER_031"
+    ],
+    "cancelled_order": "ORDER_004",
+    "order_with_after_sale": "ORDER_003",
+    "off_sale_product": "PRODUCT_016",
+    "out_of_stock_product": "PRODUCT_026"
+  }
+}

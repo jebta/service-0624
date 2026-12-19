@@ -22,6 +22,10 @@ class Settings(BaseSettings):
     jwt_algorithm: str = Field("HS256", description="JWT 签名算法")
     ecommerce_base_url: str = Field("http://192.168.200.166:8001/api/v1", description="电商业务服务接口地址")
     ecommerce_timeout_seconds: float = Field(8.0, description="调用电商业务服务的 HTTP 超时秒数")
+    ecommerce_mode: Literal["live", "fixture"] = Field(
+        "live",
+        description="电商数据来源：live 调用线上服务，fixture 读取本地合成世界（用于离线评测）",
+    )
 
     llm_provider: Literal["deepseek", "qwen"] = Field(
         "deepseek",
@@ -36,11 +40,20 @@ class Settings(BaseSettings):
 
     history_message_limit: int = Field(30, description="注入上下文的最大历史消息条数")
     history_character_budget: int = Field(12000, description="注入上下文的最大历史字符预算")
-    prompt_version: str = Field("customer-support-v1", description="当前系统提示词版本号")
+    prompt_version: str = Field("customer-support-v2", description="当前系统提示词版本号")
+    tool_scope_mode: Literal["skill", "static"] = Field(
+        "skill",
+        description="工具可见范围：skill 按领域裁剪，static 始终暴露全部工具（微调模型训练/推理一致时使用）",
+    )
 
     typesafe_api_key: str = Field("", description="TypeSafe Jev 模型 API Key")
     typesafe_base_url: str = Field("https://api.typesafe.ai", description="TypeSafe Jev 接口基础地址")
     typesafe_model: str = Field("jev-latest", description="TypeSafe System One 决策模型名称")
+    jev_enabled: bool = Field(True, description="是否启用 Jev 前置/后置校验")
+    jev_handoff_enabled: bool = Field(
+        True,
+        description="是否启用 Jev 的转人工前置拦截；离线评测微调模型时置 False 以测量模型自身能力",
+    )
 
     model_config = SettingsConfigDict(
         env_file=ENV_FILE,

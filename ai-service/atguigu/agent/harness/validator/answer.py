@@ -12,7 +12,8 @@ RESOURCE_ID_RE = re.compile(
     re.IGNORECASE,
 )
 
-NUMBER_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:元|块|件|台|套|笔|单)")
+# 「单」作为量词时排除「单元」「单位」，避免把地址里的「3单元」误判成 3 单
+NUMBER_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:元|块|件|台|套|笔|单(?!元|位))")
 
 STATUS_CODE_MAP = {
     "已支付": "paid",
@@ -43,6 +44,7 @@ def validate_answer(reply_text: str, successful_bs_tool_calls: list[AgentToolCal
     unsupported_facts = []
     # 1. 根据工具调用记录查找实时
     evidence_text, evidence_number = _collect_fact_evidence(successful_bs_tool_calls)
+    evidence_text_lower = {value.lower() for value in evidence_text}
 
     # 2. 从回复中利用正则查询提取resource_id以及量词对应的数值
     # 2.1 利用正则查询resource_id(PRODUCT_001/ORDER_001/AS_SALE_001)
@@ -58,7 +60,7 @@ def validate_answer(reply_text: str, successful_bs_tool_calls: list[AgentToolCal
 
     # 2.3 订单状态、物流状态、售后单状态(in 映射表)
     for label, code in STATUS_CODE_MAP.items():
-        if (label in reply_text or code in reply_text) and code not in evidence_text:
+        if (label in reply_text or code in reply_text) and code not in evidence_text_lower:
             unsupported_facts.append(code)
 
     if unsupported_facts:

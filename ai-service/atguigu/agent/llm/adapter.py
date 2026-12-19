@@ -27,7 +27,9 @@ def get_llm_client():
 
     return ChatOpenAI(
         **model_kwargs,
-        use_responses_api=False # 防止走chat， 要走
+        use_responses_api=False,  # 防止走 chat，要走
+        # vLLM / Qwen3：关闭 thinking，保证客服场景低延迟和稳定 JSON
+        extra_body={"chat_template_kwargs": {"enable_thinking": False}},
     )
 
 def get_jev_client() -> AsyncTypeSafeClient:

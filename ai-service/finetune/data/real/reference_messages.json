@@ -1,0 +1,284 @@
+[
+  {
+    "message_id": "msg_1795001721125_e6933c61a9b73",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的订单什么时候发货？",
+    "created_at": "2026-11-18T11:35:21.145983+00:00"
+  },
+  {
+    "message_id": "msg_1795002492254_989d21d8964198",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的订单什么时候发货？",
+    "created_at": "2026-11-18T11:48:12.292030+00:00"
+  },
+  {
+    "message_id": "msg_1795003225230_80ef8bc2ac5e28",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的订单什么时候发货？",
+    "created_at": "2026-11-18T12:00:25.268043+00:00"
+  },
+  {
+    "message_id": "msg_1795003313122_d59d9fac12b39",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的订单什么时候发货？",
+    "created_at": "2026-11-18T12:01:53.145951+00:00"
+  },
+  {
+    "message_id": "msg_1795003563193_af184cb14cd898",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的订单什么时候发货？",
+    "created_at": "2026-11-18T12:06:03.224825+00:00"
+  },
+  {
+    "message_id": "msg_1795004465204_9f81d373ab0c18",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的订单什么时候发货？",
+    "created_at": "2026-11-18T12:21:05.242710+00:00"
+  },
+  {
+    "message_id": "msg_1795004657998_8ee89026639e5",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "Aurora Pro 降噪耳机现在多少钱、还有库存吗？",
+    "created_at": "2026-11-18T12:24:18.016732+00:00"
+  },
+  {
+    "message_id": "msg_1795004754922_47df7732e8ea7",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的 ORDER_001 现在什么状态？",
+    "created_at": "2026-11-18T12:25:54.938858+00:00"
+  },
+  {
+    "message_id": "msg_1795005159157_a5c64628eff39",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我的 ORDER_001 现在什么状态？",
+    "created_at": "2026-11-18T12:32:39.192708+00:00"
+  },
+  {
+    "message_id": "msg_1795005987607_d37a12a275b29",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我想取消订单",
+    "created_at": "2026-11-18T12:46:27.644428+00:00"
+  },
+  {
+    "message_id": "msg_1795006101257_432bfa3f34a6b8",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我想取消订单",
+    "created_at": "2026-11-18T12:48:21.283645+00:00"
+  },
+  {
+    "message_id": "msg_1795006478000_ffa954863aa55",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": ".我的订单有哪些？",
+    "created_at": "2026-11-18T12:54:38.014056+00:00"
+  },
+  {
+    "message_id": "msg_1795006524823_847de1a813acd8",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我想取消 ORDER_001。",
+    "created_at": "2026-11-18T12:55:24.866461+00:00"
+  },
+  {
+    "message_id": "msg_1795006684319_41af81209e5af8",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我想取消 ORDER_001",
+    "created_at": "2026-11-18T12:58:04.347291+00:00"
+  },
+  {
+    "message_id": "msg_1795007011431_7128ce5377c99",
+    "conversation_id": "conv_d1fc899753024aa289b2a6e1de3fbd3e",
+    "text": "我想取消 ORDER_001",
+    "created_at": "2026-11-18T13:03:31.467015+00:00"
+  },
+  {
+    "message_id": "msg_1795172048794_d63ae36216b78",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "我想修改 ORDER_001 的收货地址",
+    "created_at": "2026-11-20T10:54:08.858989+00:00"
+  },
+  {
+    "message_id": "msg_1795172090509_818a58050635f",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "ORDER_002 的快递到哪了？",
+    "created_at": "2026-11-20T10:54:50.520954+00:00"
+  },
+  {
+    "message_id": "msg_1795172109253_0952d663d21db",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "`ORDER_001`的快递到哪里了？",
+    "created_at": "2026-11-20T10:55:09.263064+00:00"
+  },
+  {
+    "message_id": "msg_1795172120970_8a4799e2fead48",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "我的售后申请现在处理到哪了？",
+    "created_at": "2026-11-20T10:55:20.979936+00:00"
+  },
+  {
+    "message_id": "msg_1795172131685_b2fbe79cce2b4",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "我想对我的订单ORDER_001，申请售后",
+    "created_at": "2026-11-20T10:55:31.695904+00:00"
+  },
+  {
+    "message_id": "msg_1795172147717_1b34dad7d6db3",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "你们平台的退货政策是什么？",
+    "created_at": "2026-11-20T10:55:47.728471+00:00"
+  },
+  {
+    "message_id": "msg_1795172155760_2f5f171eadeb2",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "ORDER_002 现在是什么状态，快递又到哪了？",
+    "created_at": "2026-11-20T10:55:55.771161+00:00"
+  },
+  {
+    "message_id": "msg_1795172196462_907ffc7c997ef8",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "Aurora Lite 真无线耳机还有库存吗？如果买了，七天无理由退货有什么要求？",
+    "created_at": "2026-11-20T10:56:36.473961+00:00"
+  },
+  {
+    "message_id": "msg_1795172249596_f2c97eb57ab818",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "ORDER_002 的状态和物流分别怎样？签收后七天无理由退货从哪天算？",
+    "created_at": "2026-11-20T10:57:29.608811+00:00"
+  },
+  {
+    "message_id": "msg_1795172261957_205e28b7a7d7d",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "帮我查一下那笔订单。",
+    "created_at": "2026-11-20T10:57:41.975759+00:00"
+  },
+  {
+    "message_id": "msg_1795172347817_92d062ff667ff",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "ORDER_999 现在到哪了？",
+    "created_at": "2026-11-20T10:59:07.839963+00:00"
+  },
+  {
+    "message_id": "msg_1795172424623_0ebdec103aa79",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "模拟网络故障产生 `TOOL_CALL_FAILED`",
+    "created_at": "2026-11-20T11:00:24.676088+00:00"
+  },
+  {
+    "message_id": "msg_1795172619136_fb3a42d0d9a3b",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "我要转人工客服。",
+    "created_at": "2026-11-20T11:03:39.168564+00:00"
+  },
+  {
+    "message_id": "msg_1795172920644_1f06507b4a3338",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "你好",
+    "created_at": "2026-11-20T11:08:40.670946+00:00"
+  },
+  {
+    "message_id": "msg_1795172984375_63433c48bed05",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "你好",
+    "created_at": "2026-11-20T11:09:44.386798+00:00"
+  },
+  {
+    "message_id": "msg_1795173065866_ad7501912f3d2",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "你好",
+    "created_at": "2026-11-20T11:11:05.881683+00:00"
+  },
+  {
+    "message_id": "msg_1795173148409_8b876911b00638",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "你好啊",
+    "created_at": "2026-11-20T11:12:28.422176+00:00"
+  },
+  {
+    "message_id": "msg_1795173886885_082ea173c9dc",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "你好啊",
+    "created_at": "2026-11-20T11:24:46.900294+00:00"
+  },
+  {
+    "message_id": "msg_1795174181211_e7c5084185308",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "你好",
+    "created_at": "2026-11-20T11:29:41.233705+00:00"
+  },
+  {
+    "message_id": "msg_1795174313876_1d9b243a8447d8",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "百变",
+    "created_at": "2026-11-20T11:31:53.899521+00:00"
+  },
+  {
+    "message_id": "msg_1795174356667_26dad8b7cc0ce8",
+    "conversation_id": "conv_6dfe61613ea6436ba81c852114ccabc6",
+    "text": "ORDER_002 已发货，但我和商家对退款产生争议，我要投诉并请客服处理。",
+    "created_at": "2026-11-20T11:32:36.682196+00:00"
+  },
+  {
+    "message_id": "msg_1795179076617_70d0dad667c1f",
+    "conversation_id": "conv_006fad292dc445939b019e31335fee04",
+    "text": "我要转人工客服。",
+    "created_at": "2026-11-20T12:51:16.656834+00:00"
+  },
+  {
+    "message_id": "msg_1795179284682_9fcf8f71ab2f",
+    "conversation_id": "conv_006fad292dc445939b019e31335fee04",
+    "text": "我要转人工客服",
+    "created_at": "2026-11-20T12:54:44.703110+00:00"
+  },
+  {
+    "message_id": "msg_1795179527250_94c572f9fcb168",
+    "conversation_id": "conv_006fad292dc445939b019e31335fee04",
+    "text": "我要转人工客服",
+    "created_at": "2026-11-20T12:58:47.269010+00:00"
+  },
+  {
+    "message_id": "msg_1795179734028_ae1a5756fed0e8",
+    "conversation_id": "conv_006fad292dc445939b019e31335fee04",
+    "text": "我要转人工客服",
+    "created_at": "2026-11-20T13:02:14.089873+00:00"
+  },
+  {
+    "message_id": "msg_1795179902506_9c5b402c644d08",
+    "conversation_id": "conv_006fad292dc445939b019e31335fee04",
+    "text": "我要转人工客服",
+    "created_at": "2026-11-20T13:05:02.538672+00:00"
+  },
+  {
+    "message_id": "msg_1795180084866_f9c1d3219a60a",
+    "conversation_id": "conv_006fad292dc445939b019e31335fee04",
+    "text": "我要转人工客服",
+    "created_at": "2026-11-20T13:08:04.900679+00:00"
+  },
+  {
+    "message_id": "msg_1795182089883_d5cffd3f77f7a8",
+    "conversation_id": "conv_598af670039249e494c5e3ef189bccc3",
+    "text": "我想转人工",
+    "created_at": "2026-11-20T13:41:29.916278+00:00"
+  },
+  {
+    "message_id": "msg_1795182189906_f6affc323cf7d8",
+    "conversation_id": "conv_598af670039249e494c5e3ef189bccc3",
+    "text": "我想转人工客服",
+    "created_at": "2026-11-20T13:43:09.939515+00:00"
+  },
+  {
+    "message_id": "msg_1795182864546_84242921c2ed8",
+    "conversation_id": "conv_598af670039249e494c5e3ef189bccc3",
+    "text": "我想转人工客服",
+    "created_at": "2026-11-20T13:54:24.584194+00:00"
+  },
+  {
+    "message_id": "msg_1795182921287_748db0970869a",
+    "conversation_id": "conv_598af670039249e494c5e3ef189bccc3",
+    "text": "我想转人工客服",
+    "created_at": "2026-11-20T13:55:21.299253+00:00"
+  },
+  {
+    "message_id": "msg_1795182994807_7fcb068ffda918",
+    "conversation_id": "conv_598af670039249e494c5e3ef189bccc3",
+    "text": "我想转人工客服",
+    "created_at": "2026-11-20T13:56:34.825347+00:00"
+  }
+]

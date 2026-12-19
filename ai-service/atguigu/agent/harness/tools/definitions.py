@@ -10,7 +10,7 @@ from atguigu.agent.harness.run.context import AgentRunContext
 from atguigu.agent.harness.tools.executor import ToolExecutor, tool_executor
 from atguigu.app.services.knowledge import search_kb
 from atguigu.common.utils import normalized_resource_id
-from atguigu.infrastructure.client import EcommerceClient
+from atguigu.infrastructure.client import get_ecommerce_client
 
 
 @tool  # 【声明第1步：注解】注册为 LangChain 标准工具
@@ -24,7 +24,7 @@ async def search_products(
     返回匹配商品的名称、类别、价格、库存、状态、描述和规格。
     """
     # 1. 构建电商服务客户端
-    ecommerce_client = EcommerceClient(access_token=runtime.context.access_token)
+    ecommerce_client = get_ecommerce_client(runtime.context.access_token, runtime.context.user_id)
 
     # 2. 构建请求参数
     tool_arguments = {"query": query}
@@ -44,7 +44,7 @@ async def get_product(
     用户已经明确商品编号，并询问该商品的详情或库存信息时调用。
     """
     # 1. 构建电商服务客户端
-    ecommerce_client = EcommerceClient(access_token=runtime.context.access_token)
+    ecommerce_client = get_ecommerce_client(runtime.context.access_token, runtime.context.user_id)
 
     normalized_product_id = normalized_resource_id(product_id)
     # 2. 构建请求参数
@@ -64,7 +64,7 @@ async def list_orders(
     返回订单编号、状态、金额、创建时间和商品信息，只读取数据，不取消订单、退款或修改地址。
     """
     # 1. 构建电商服务客户端
-    ecommerce_client = EcommerceClient(access_token=runtime.context.access_token)
+    ecommerce_client = get_ecommerce_client(runtime.context.access_token, runtime.context.user_id)
 
     # 3. 调用工具执行器，返回结果
     return await tool_executor.execute_tool(runtime, "list_orders", {}, operator=lambda: ecommerce_client.get_json("/orders"))
@@ -81,7 +81,7 @@ async def get_order(
     只读取数据，不取消订单、退款或修改地址。
     """
     # 1. 构建电商服务客户端
-    ecommerce_client = EcommerceClient(access_token=runtime.context.access_token)
+    ecommerce_client = get_ecommerce_client(runtime.context.access_token, runtime.context.user_id)
 
     normalized_order_id = normalized_resource_id(order_id)
     # 2. 构建请求参数
@@ -103,7 +103,7 @@ async def get_logistics(
     订单基础信息应使用 get_order 查询
     """
     # 1. 构建电商服务客户端
-    ecommerce_client = EcommerceClient(runtime.context.access_token)
+    ecommerce_client = get_ecommerce_client(runtime.context.access_token, runtime.context.user_id)
 
     normalized_order_id = normalized_resource_id(order_id)
 
@@ -129,7 +129,7 @@ async def list_after_sales(
    已经明确订单编号时按订单查询，否则返回当前用户的全部售后记录。
    """
     # 1. 构建电商服务客户端
-    ecommerce_client = EcommerceClient(access_token=runtime.context.access_token)
+    ecommerce_client = get_ecommerce_client(runtime.context.access_token, runtime.context.user_id)
 
     normalized_order_id = normalized_resource_id(order_id) if order_id is not None else None
     # 2. 构建请求参数
@@ -148,8 +148,17 @@ async def load_skill(
     """
     加载客服领域技能并更新当前 Agent 的能力范围
     """
-    # 1.根据code码得到skill_definition
-    skill_definition: SkillDefinition = SKILL_CATALOG.get_skill_definition(skill_code)
+    # 1.根据code码得到skill_definition（兼容省略 _service 后缀的写法）
+    raw_code = skill_code.strip()
+    skill_definition: SkillDefinition | None = SKILL_CATALOG.get_skill_definition(raw_code)
+    if skill_definition is None and not raw_code.endswith("_service"):
+        skill_definition = SKILL_CATALOG.get_skill_definition(f"{raw_code}_service")
+    if skill_definition is None:
+        valid_codes = "、".join(code.value for code in SkillCode)
+        return ToolMessage(
+            content=f"未知领域码{skill_code}，可用领域码：{valid_codes}",
+            tool_call_id=runtime.tool_call_id,
+        )
 
     # 2.获得该领域的所有指导信息
     skill_guidance = "\n".join(
@@ -158,9 +167,9 @@ async def load_skill(
     # 3.利用Command修改state并返回工具消息
     return Command(
         update={
-            "skill_code": skill_code,
+            "skill_code": skill_definition.code.value,
             "messages": [
-                ToolMessage(content=f"已加载到领域码{skill_code},且对应的领域指导是{skill_guidance}",
+                ToolMessage(content=f"已加载到领域码{skill_definition.code.value},且对应的领域指导是{skill_guidance}",
                             tool_call_id=runtime.tool_call_id)
             ]
         }

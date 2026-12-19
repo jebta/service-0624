@@ -7,6 +7,7 @@ from atguigu.agent.harness.tools.catalog import TOOL_CATALOG, ToolCategory
 from atguigu.agent.llm.output import AgentOutput
 from atguigu.app.models.enums import ReplyType, ToolResultCode
 from atguigu.app.models.models import AgentToolCall
+from atguigu.common.settings import get_settings
 
 
 class ValidateAgentOutError(ValueError):
@@ -34,6 +35,8 @@ class Validator:
         """
         # 1. 获得回复类型
         reply_type = agent_output.reply_type
+        # 1.1 结构化决策字段（intent/slots/conflicts）随结果透传
+        decision = _serialize_decision(agent_output)
 
         # 2. 查询工具调用记录
         stmt = select(AgentToolCall).where(AgentToolCall.trace_id == trace_id).order_by(AgentToolCall.created_at)
@@ -57,7 +60,8 @@ class Validator:
             if not bs_tool_calls and tool_calls:
                 return build_result(
                     ReplyType.ANSWER,
-                    agent_output.text  # LLM回复内容返回了
+                    agent_output.text,  # LLM回复内容返回了
+                    decision=decision,
                 )
 
             # d) 获取成功调用业务类型的工具  【不等于TOOL_CALL_FAILED】
@@ -68,14 +72,16 @@ class Validator:
             if not successful_bs_tool_calls and bs_tool_calls:
                 return build_result(
                     ReplyType.DECLINE,  # 自己构建明确的拒绝
-                    BUSINESS_FAILURE_MESSAGE
+                    BUSINESS_FAILURE_MESSAGE,
+                    decision=decision,
                 )
 
             # f) 有调用成功业务工具（校验ANSWER）
             validate_answer(agent_output.text, successful_bs_tool_calls)
 
-            # g) Jev 语义护栏校验answer
-            await check_output(agent_output.text, successful_bs_tool_calls)
+            # g) Jev 语义护栏校验answer（离线评测可关闭）
+            if get_settings().jev_enabled:
+                await check_output(agent_output.text, successful_bs_tool_calls)
 
             # h) 检验页面行动
             page_action: dict[str, Any] = validate_page_action(successful_bs_tool_calls, agent_output.page_action)
@@ -84,6 +90,7 @@ class Validator:
                 ReplyType.ANSWER,
                 agent_output.text,
                 page_action=page_action,
+                decision=decision,
             )
         # 3.2 校验回复类型是转人工请求（REQUEST_HANDOFF）
         if reply_type == ReplyType.REQUEST_HANDOFF:
@@ -94,7 +101,8 @@ class Validator:
             return build_result(
                 ReplyType.REQUEST_HANDOFF,
                 agent_output.text,
-                request_summary=agent_output.handoff_summary
+                request_summary=agent_output.handoff_summary,
+                decision=decision,
             )
         # 3.3 校验回复类型意图澄清（CLARIFY）
         if reply_type == ReplyType.CLARIFY:
@@ -104,13 +112,28 @@ class Validator:
                 ReplyType.CLARIFY,
                 agent_output.text,
                 choices=choices,
+                decision=decision,
             )
 
         # 3.4 校验回复类型是明确拒绝（DECLINE）
         return build_result(
             ReplyType.DECLINE,
-            BUSINESS_FAILURE_MESSAGE
+            BUSINESS_FAILURE_MESSAGE,
+            decision=decision,
         )
+
+
+def _serialize_decision(agent_output: AgentOutput) -> dict[str, Any]:
+    """把结构化决策字段转换为可 JSON 序列化的字典。"""
+    slots = agent_output.slots
+    return {
+        "intent": [getattr(intent, "value", intent) for intent in agent_output.intent],
+        "slots": slots.model_dump() if hasattr(slots, "model_dump") else slots,
+        "conflicts": [
+            conflict.model_dump() if hasattr(conflict, "model_dump") else conflict
+            for conflict in agent_output.conflicts
+        ],
+    }
 
 
 def build_result(
@@ -120,6 +143,7 @@ def build_result(
         request_summary: str | None = None,
         page_action: dict[str, Any] | None = None,
         choices: list[dict[str, Any]] | None = None,
+        decision: dict[str, Any] | None = None,
 ):
     """
         职责：统一返回给Customer-service结构
@@ -127,14 +151,16 @@ def build_result(
         2. 回复答案（可信）
         3. 转人工的摘要
         4. 页面行动需要的按钮信息
-        5. 澄清选项卡（服务端自己构建的）:
+        5. 澄清选项卡（服务端自己构建的）
+        6. 结构化决策字段（intent/slots/conflicts）
         """
     return {
         "reply_type": reply_type,
         "text": reply_text,
         "summary": request_summary,
         "page_action": page_action,
-        "choices": choices
+        "choices": choices,
+        **({"decision": decision} if decision is not None else {}),
     }
 
 
